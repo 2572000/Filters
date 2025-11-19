@@ -1,0 +1,27 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+@BaseUrl=https://localhost:7267
+
+GET {{BaseUrl}}/api/Products
+tenantId:TenantA
+x-api-key:ABC123
+
+####
+GET {{BaseUrl}}/api/Products
+
+####
+GET {{BaseUrl}}/api/Documnet/10
+
+####
+GET {{BaseUrl}}/minimalApi
+
+
+####
+GET {{BaseUrl}}/Order
+
+
+####
+GET {{BaseUrl}}/customer
+
+
+####
+GET {{BaseUrl}}/test
